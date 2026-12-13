@@ -1,0 +1,14 @@
+{
+  "name": "petshop",
+  "version": "1.0.0",
+  "description": "API REST para gerenciar registros de pet shop em memória.",
+  "private": true,
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  }
+}
